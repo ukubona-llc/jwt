@@ -1,5 +1,5 @@
 # Ukubona
-Vite / React -> FastAPI -> PostgreSQL -> JWT  -> RLS Federated Tiers
+Vite / React → FastAPI → PostgreSQL → JWT  → RLS Federated Tiers
 
 # xAI
 Unavailable
